@@ -1,7 +1,6 @@
 package org.javarush.models_entity.map;
 
 import org.javarush.models_entity.organism.Organism;
-
 import java.util.ArrayList;
 import java.util.List;
 
