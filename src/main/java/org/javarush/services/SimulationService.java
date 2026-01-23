@@ -27,11 +27,6 @@ public class SimulationService {
         animalLifeSimulation(island);
     }
 
-/*    public void simulateDay(Island island) { //этот метод рабочий-до класса гусеница(случай чего- его восстановить,а верхние 3 позиции -каррентДэй- убрать
-        plantGrowth(island);
-        animalLifeSimulation(island);
-    }  */
-
     void animalLifeSimulation(Island island) {
         ExecutorService executorService = Executors.newCachedThreadPool();
         int rows = island.getRows();

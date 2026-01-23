@@ -45,8 +45,7 @@ public class SimulationCLI {
         config.animalsCount.put(AnimalType.MOUSE, 380);
         config.animalsCount.put(AnimalType.CATERPILLAR, 1);
 
-
-        // режим симуляции
+        // РЕЖИМИ СИМУЛЯЦІІ- (1- до вимирання;  2- з зафіксованими днями)
         config.simulationMode = SimulationMode.UNTIL_EXTINCTION;
         // config.simulationMode = SimulationMode.FIXED_DAYS;
         // config.daysCount = 50;
