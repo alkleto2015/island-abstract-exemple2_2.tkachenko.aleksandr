@@ -43,7 +43,8 @@ public class SimulationCLI {
         config.animalsCount.put(AnimalType.GOAT, 270);
         config.animalsCount.put(AnimalType.DUCK, 150);
         config.animalsCount.put(AnimalType.MOUSE, 380);
-        //режим симуляції- ДО ВИМИРАННЯ.рекомендована чисельність CATERPILLAR- або 0; або 1; або 2;
+        //режим симуляції- ДО ВИМИРАННЯ.рекомендована чисельність CATERPILLAR- або 0; або 1;
+        //читати коментар в класі Caterpillar
         config.animalsCount.put(AnimalType.CATERPILLAR, 1);
 
         // РЕЖИМИ СИМУЛЯЦІЇ- (1- ДО ВИМИРАННЯ;  2- ФІКСОВАНІ ДНІ)
